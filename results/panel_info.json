@@ -1,0 +1,31 @@
+{
+  "rows": 61250,
+  "settlement_dates": [
+    "2023-07-01",
+    "2026-12-27"
+  ],
+  "missing": {
+    "rsp": 5736,
+    "mid": 34,
+    "mid_vol": 4,
+    "n2ex_vol": 254,
+    "wind_out": 2,
+    "ccgt_out": 2,
+    "ps_out": 2,
+    "interconnector_out": 2,
+    "fuel_pub": 2,
+    "indo": 2,
+    "indo_pub": 2,
+    "ndf": 412,
+    "solar_da": 720,
+    "wind_da_b1440": 720,
+    "dgws_pub": 720,
+    "solar_out": 772,
+    "wind_out_b1630": 772,
+    "drm2": 294,
+    "lolp2": 294,
+    "drm2_pub": 282
+  },
+  "n2ex_nonzero_volume_periods": 149,
+  "mid_zero_volume_periods": 30
+}

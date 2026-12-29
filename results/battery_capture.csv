@@ -1,0 +1,9 @@
+strategy,relative_to,pct,lo,hi
+da_naive_d2,da_perfect,43.6826,40.5382,46.7385
+da_ridge,da_perfect,68.7281,65.8724,71.2
+da_gbm,da_perfect,68.0019,64.6544,70.9678
+imb_ridge,imb_perfect,35.7727,32.4815,38.6011
+imb_dayahead,imb_perfect,59.9104,57.3245,62.6512
+imb_gate_closure,imb_perfect,57.9327,54.9169,61.0473
+imb_da_schedule,da_perfect,123.707,119.232,129.352
+imb_gate_closure,da_perfect,113.063,107.724,119.199

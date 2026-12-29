@@ -1,0 +1,10 @@
+{
+  "one_cycle": {
+    "lp": 2166
+  },
+  "two_cycles": {
+    "lp": 2148,
+    "milp": 18
+  },
+  "note": "solution used for the perfect-foresight day-ahead and imbalance schedules: lp = the LP was already exclusive; milp = re-solved with binaries because the LP charged and discharged at once"
+}

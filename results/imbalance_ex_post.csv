@@ -1,0 +1,3 @@
+wind forecast,n,r2,const,wind_err,solar_err,demand_err,r2_lo,r2_hi,wind_err_lo,wind_err_hi,solar_err_lo,solar_err_hi,demand_err_lo,demand_err_hi
+day-ahead wind forecast (17:00 the day before),50567,0.0441295,-43.3859,-0.00787219,-0.10948,0.0265526,0.0333014,0.0567423,-0.015291,-0.000648669,-0.137744,-0.0797735,0.016934,0.0386436
+latest wind forecast before gate closure,50567,0.0423958,-32.7602,0.000179009,-0.108062,0.0277055,0.0309376,0.0554524,-0.00774828,0.00806952,-0.136724,-0.0791221,0.0180738,0.0390736

@@ -1,0 +1,83 @@
+{
+  "source": "Elexon Insights Solution API (BMRS), https://data.elexon.co.uk/bmrs/api/v1 (free, no key)",
+  "licence_note": "Contains BMRS data (c) Elexon Limited copyright and database right; includes NESO forecasts published through BMRS.",
+  "settlement_dates": [
+    "2023-07-01",
+    "2026-12-27"
+  ],
+  "datasets": {
+    "mid": {
+      "endpoint": "/datasets/MID/stream",
+      "description": "Market Index Data: price and volume per settlement period, APX and N2EX providers (MID)",
+      "requests": 42,
+      "records": 126338,
+      "first_utc": "2026-12-29T01:17:03Z",
+      "last_utc": "2026-12-29T01:17:52Z"
+    },
+    "fuelhh": {
+      "endpoint": "/datasets/FUELHH/stream",
+      "description": "Half-hourly generation outturn by fuel type, transmission-metered (FUELHH)",
+      "requests": 42,
+      "records": 1198737,
+      "first_utc": "2026-12-29T01:17:53Z",
+      "last_utc": "2026-12-29T01:18:43Z"
+    },
+    "demand_outturn": {
+      "endpoint": "/demand/outturn/stream",
+      "description": "Initial national and transmission demand outturn (INDO, ITSDO)",
+      "requests": 42,
+      "records": 61248,
+      "first_utc": "2026-12-29T01:18:44Z",
+      "last_utc": "2026-12-29T01:19:33Z"
+    },
+    "ndf_earliest": {
+      "endpoint": "/forecast/demand/day-ahead/earliest/stream",
+      "description": "Earliest published national demand forecast per period (NDF), with its publish time",
+      "requests": 42,
+      "records": 63306,
+      "first_utc": "2026-12-29T01:19:34Z",
+      "last_utc": "2026-12-29T01:20:24Z"
+    },
+    "windfor": {
+      "endpoint": "/datasets/WINDFOR/stream",
+      "description": "Every published wind generation forecast vintage, hourly, BM-metered wind (WINDFOR)",
+      "requests": 42,
+      "records": 655127,
+      "first_utc": "2026-12-29T01:20:25Z",
+      "last_utc": "2026-12-29T01:21:17Z"
+    },
+    "dgws_da": {
+      "endpoint": "/forecast/generation/wind-and-solar/day-ahead",
+      "description": "Day-ahead wind and solar generation forecast (DGWS / B1440), published about 16:45 UTC the day before",
+      "requests": 213,
+      "records": 184848,
+      "first_utc": "2026-12-29T01:21:18Z",
+      "last_utc": "2026-12-29T01:25:33Z"
+    },
+    "agws": {
+      "endpoint": "/generation/actual/per-type/wind-and-solar",
+      "description": "Actual or estimated wind and solar generation (AGWS / B1630)",
+      "requests": 213,
+      "records": 188358,
+      "first_utc": "2026-12-29T01:25:34Z",
+      "last_utc": "2026-12-29T01:29:49Z"
+    },
+    "lolpdrm": {
+      "endpoint": "/forecast/system/loss-of-load",
+      "description": "Loss-of-load probability and de-rated margin forecasts at 1, 2, 4, 8 and 12 hours ahead (LOLPDRM)",
+      "requests": 213,
+      "records": 309397,
+      "first_utc": "2026-12-29T01:29:50Z",
+      "last_utc": "2026-12-29T01:34:05Z"
+    },
+    "system_prices": {
+      "endpoint": "/balancing/settlement/system-prices/{date}",
+      "description": "System (imbalance) prices and net imbalance volume per settlement period (DISEBSP)",
+      "requests": 1276,
+      "records": 61250,
+      "first_utc": "2026-12-29T01:34:06Z",
+      "last_utc": "2026-12-29T02:01:17Z"
+    }
+  },
+  "per_request_log": "data/raw/manifest.jsonl (not committed; one line per request with URL, parameters, status, retrieval time and SHA-256)"
+}

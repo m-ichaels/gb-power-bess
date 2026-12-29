@@ -1,0 +1,4 @@
+year,share_short_pct,climatology,"persistence, day ahead","logistic, day ahead","boosted trees, day ahead","persistence, gate closure","logistic, gate closure","boosted trees, gate closure"
+2024,47.5835,0.597095,0.574988,0.602949,0.602539,0.632446,0.66364,0.6505
+2025,46.0049,0.580221,0.573153,0.608223,0.610302,0.620667,0.656618,0.658316
+2026,47.176,0.573763,0.573775,0.613424,0.609197,0.628659,0.661077,0.667859

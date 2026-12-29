@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gbpower"
+version = "0.1.0"
+description = "GB short-term power: imbalance-price predictability, battery arbitrage and market structure on free Elexon data"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy", "matplotlib", "requests", "psutil"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["gbpower"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

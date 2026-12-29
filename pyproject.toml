@@ -7,7 +7,7 @@ name = "gbpower"
 version = "0.1.0"
 description = "GB short-term power: imbalance-price predictability, battery arbitrage and market structure on free Elexon data"
 requires-python = ">=3.11"
-dependencies = ["numpy", "pandas", "pyarrow", "scipy", "matplotlib", "requests", "psutil"]
+dependencies = ["numpy", "pandas>=2.1", "pyarrow", "scipy>=1.9", "scikit-learn", "matplotlib", "requests", "psutil"]
 
 [project.optional-dependencies]
 test = ["pytest"]
